@@ -1,0 +1,9 @@
+# PyTorch Model Weights
+*.pth
+
+# Image Dataset
+dataset/
+
+# Incomplete Downloads
+*.crdownload
+*.crdownload.zip
